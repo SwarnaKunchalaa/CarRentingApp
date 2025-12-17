@@ -28,7 +28,7 @@ export class Vehicles {
           alert("user created successfully")
         },
         error: (error) => {
-          alert("error - " + error)
+          alert("errorrrrrrrrrrrrrrrr - " + error)
         }
       })
   }
